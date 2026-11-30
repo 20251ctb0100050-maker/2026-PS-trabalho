@@ -72,3 +72,9 @@ sudo mariadb < banco.sql
 - Implementação de `LeitorDAO` (cadastrar, buscar por matrícula, listar e excluir) e atualização de `Leitor` com `id`.
 - Criação da interface `TelaLeitores` e das validações em `ValidadorLeitor` e `LeitorInvalidoException`.
 - Testes automatizados no `TesteLeitores` validando persistência e regras de negócio.
+
+## Aula 48 — Cadastro de Leitores no Banco de Dados
+- Criação da tabela `leitores` no `banco.sql` com `UNIQUE` na matrícula e `DEFAULT 3` no limite de empréstimos.
+- Implementação de `LeitorDAO` (cadastrar, buscar por matrícula, listar e excluir) e atualização de `Leitor` com `id`.
+- Criação da interface `TelaLeitores` e das validações em `ValidadorLeitor` e `LeitorInvalidoException`.
+- Testes automatizados no `TesteLeitores` validando persistência e regras de negócio.
