@@ -78,3 +78,9 @@ sudo mariadb < banco.sql
 - Implementação de `LeitorDAO` (cadastrar, buscar por matrícula, listar e excluir) e atualização de `Leitor` com `id`.
 - Criação da interface `TelaLeitores` e das validações em `ValidadorLeitor` e `LeitorInvalidoException`.
 - Testes automatizados no `TesteLeitores` validando persistência e regras de negócio.
+
+## Aula 49 — Empréstimos e Devoluções no Banco de Dados
+- Tabela `emprestimos` no `banco.sql` ligando `livros(id)` e `leitores(id)` por chaves estrangeiras (`FOREIGN KEY`).
+- `Emprestimo.java` e `EmprestimoDAO.java` com as 4 regras de empréstimo, prazo de 7 dias, consultas com `JOIN` e devolução via `data_devolucao`.
+- `TesteEmprestimos.java` validando todas as regras e o fluxo de devolução.
+- `TelaEmprestimos.java` (balcão de atendimento Swing para empréstimos e devoluções).
