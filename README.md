@@ -60,6 +60,7 @@ O exemplo cresce a cada aula no [repositório do modelo](https://github.com/Prof
 ---
 
 **Profe. Berssa** | Dr. João Henrique Berssanette
+
 ## Configuração do Banco de Dados
 
 Para criar ou atualizar a estrutura do banco de dados como administrador:
@@ -67,20 +68,3 @@ Para criar ou atualizar a estrutura do banco de dados como administrador:
 ```bash
 sudo service mariadb start
 sudo mariadb < banco.sql
-## Aula 48 — Cadastro de Leitores no Banco de Dados
-- Criação da tabela `leitores` no `banco.sql` com `UNIQUE` na matrícula e `DEFAULT 3` no limite de empréstimos.
-- Implementação de `LeitorDAO` (cadastrar, buscar por matrícula, listar e excluir) e atualização de `Leitor` com `id`.
-- Criação da interface `TelaLeitores` e das validações em `ValidadorLeitor` e `LeitorInvalidoException`.
-- Testes automatizados no `TesteLeitores` validando persistência e regras de negócio.
-
-## Aula 48 — Cadastro de Leitores no Banco de Dados
-- Criação da tabela `leitores` no `banco.sql` com `UNIQUE` na matrícula e `DEFAULT 3` no limite de empréstimos.
-- Implementação de `LeitorDAO` (cadastrar, buscar por matrícula, listar e excluir) e atualização de `Leitor` com `id`.
-- Criação da interface `TelaLeitores` e das validações em `ValidadorLeitor` e `LeitorInvalidoException`.
-- Testes automatizados no `TesteLeitores` validando persistência e regras de negócio.
-
-## Aula 49 — Empréstimos e Devoluções no Banco de Dados
-- Tabela `emprestimos` no `banco.sql` ligando `livros(id)` e `leitores(id)` por chaves estrangeiras (`FOREIGN KEY`).
-- `Emprestimo.java` e `EmprestimoDAO.java` com as 4 regras de empréstimo, prazo de 7 dias, consultas com `JOIN` e devolução via `data_devolucao`.
-- `TesteEmprestimos.java` validando todas as regras e o fluxo de devolução.
-- `TelaEmprestimos.java` (balcão de atendimento Swing para empréstimos e devoluções).
